@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <title>Options | Tasklog Chrome Extension</title>
+    <link rel="stylesheet" type="text/css" href="https://tasklog.app/api/f7/css/framework7.material.min.css"></link>
+    <style>
+        form { max-width: 600px; margin-left: auto; margin-right: auto; }
+        .item-title { width: 50% !important; }
+        .item-input { text-align: right; }
+        .block-footer { color: gray; text-align: center; }
+    </style>
+</head>
+
+<body>
+        <div class="views tabs toolbar-through">
+            <div id="view-options" class="view tab active">
+                <div class="navbar">
+                    <div class="navbar-inner">
+                        <div class="center">
+                            Tasklog App | Chrome Extension
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pages navbar-through">
+                    <div data-page="options" class="page">
+                        <div class="page-content">
+                            <form method="POST">
+                                <div class="content-block-title">Options</div>
+                                <div class="list-block">
+                                    <ul>
+                                        <li>
+                                            <div class="item-content">
+                                                <div class="item-inner">
+                                                    <div class="item-title label">
+                                                        Enable Web Widget
+                                                        <br /><a class="link external" target="_blank" href="https://tasklog.app/@/chrome-extension/"><small>Learn more</small></a>
+                                                    </div>
+                                                    <div class="item-input">
+                                                        <label class="label-switch">
+                                                            <input type="checkbox" name="option[web-widget]">
+                                                            <div class="checkbox"></div>
+                                                        </label>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <div class="item-content">
+                                                <div class="item-inner">
+                                                    <div class="item-title label">
+                                                        Enable Trello Widget
+                                                        <br /><a class="link external" target="_blank" href="https://tasklog.app/@/chrome-extension/"><small>Learn more</small></a>
+                                                    </div>
+                                                    <div class="item-input">
+                                                        <label class="label-switch">
+                                                            <input type="checkbox" name="option[trello-widget]">
+                                                            <div class="checkbox"></div>
+                                                        </label>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <div class="item-content">
+                                                <div class="item-inner">
+                                                    <div class="item-title label">
+                                                        Enable Todoist Widget
+                                                        <br /><a class="link external" target="_blank" href="https://tasklog.app/@/chrome-extension/"><small>Learn more</small></a>
+                                                    </div>
+                                                    <div class="item-input">
+                                                        <label class="label-switch">
+                                                            <input type="checkbox" name="option[todoist-widget]">
+                                                            <div class="checkbox"></div>
+                                                        </label>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <div class="item-content">
+                                                <div class="item-inner">
+                                                    <div class="item-title label">
+                                                        Enable Remember the Milk Widget
+                                                        <br /><a class="link external" target="_blank" href="https://tasklog.app/@/chrome-extension/"><small>Learn more</small></a>
+                                                    </div>
+                                                    <div class="item-input">
+                                                        <label class="label-switch">
+                                                            <input type="checkbox" name="option[rtm-widget]">
+                                                            <div class="checkbox"></div>
+                                                        </label>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </form>
+                            <div class="block-footer">
+                                © 2013 - 2018 <a class="link external" target="_blank" href="https://tasklog.app/">Tasklog App</a><br />
+                                <small>Made by <a class="link external" target="_blank" href="https://www.petrnagy.cz/">Petr Nagy</a></small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+</body>
+<script src="https://tasklog.app/api/f7/js/framework7.min.js"></script>
+<script src="options.js"></script>
+
+</html>
